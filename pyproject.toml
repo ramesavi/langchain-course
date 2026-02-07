@@ -1,0 +1,18 @@
+[project]
+name = "langchain-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "apple-certifi>=2.3.3",
+    "langchain>=1.2.0",
+    "langchain-classic>=1.0.0",
+    "langchain-openai>=1.1.6",
+    "langchain-tavily>=0.2.15",
+    "python-dotenv>=1.2.1",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.apple.com/simple"
+default = true
